@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../SafeAccess/SafeAccess/SafeAccess.csproj" />
+  <Project Path="AiApi.csproj" />
+</Solution>
